@@ -25,7 +25,7 @@ header {
     width: 300px;
 }
 
-.crypto-img {
+.crypto-img, .crypto-img-two{
     width: 300px;
     margin-top: -10%;
     height: auto;
